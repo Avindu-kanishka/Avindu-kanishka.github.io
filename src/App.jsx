@@ -26,6 +26,7 @@ const navigation = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
+  { label: "Certifications", href: "#certifications" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -361,6 +362,35 @@ function App() {
             })}
           </div>
           <div className="projects-footer-note"><Sparkles size={16} /> More experiments and learning projects live on GitHub.</div>
+        </section>
+
+        <section className="section-wrap certifications-section" id="certifications">
+          <SectionHeading
+            eyebrow="LEARNING & RECOGNITION"
+            title={<>Certifications & <span className="heading-accent">participation.</span></>}
+            description="Courses and professional learning events that support my ongoing development in data science, analytics, and technology."
+          />
+          <div className="certifications-grid">
+            <article className="certification-card">
+              <div className="certification-card-top"><span className="certification-type">COURSE COMPLETION</span><span className="certification-year">2026</span></div>
+              <h3>Python for Machine Learning & Data Science Masterclass</h3>
+              <p className="certification-issuer">Udemy · Jose Portilla, Pierian Training</p>
+              <p className="certification-detail">Completed 7 November 2026 · 44 total hours</p>
+              <a className="certification-link" href="https://ude.my/UC-918e244c-d864-4c8d-9a77-671be631e0a5" target="_blank" rel="noreferrer">View certificate <ArrowUpRight size={15} /></a>
+            </article>
+            <article className="certification-card">
+              <div className="certification-card-top"><span className="certification-type">CERTIFICATE OF PARTICIPATION</span><span className="certification-year">2026</span></div>
+              <h3>Data Xplore 2.0</h3>
+              <p className="certification-issuer">Statistics Society, University of Sri Jayewardenepura</p>
+              <p className="certification-detail">Data Analysis and Report Submission, and Online Dashboard Workshop · 25 April 2026</p>
+            </article>
+            <article className="certification-card">
+              <div className="certification-card-top"><span className="certification-type">CERTIFICATE OF PARTICIPATION</span><span className="certification-year">2026</span></div>
+              <h3>Engineering for Humanity 2026 – Pre-conference Webinar</h3>
+              <p className="certification-issuer">Engineers Without Borders Sri Lanka & gapHQ</p>
+              <p className="certification-detail">“Smarter, Stronger, Greener: A systems level approach to AI enabled energy infrastructure” · 28 April 2026</p>
+            </article>
+          </div>
         </section>
 
         <section className="contact-section" id="contact">
