@@ -71,10 +71,21 @@ const skillGroups = [
 
 const projects = [
   {
+    title: "EV Charging Station Optimization",
+    category: "Graph Theory",
+    icon: BrainCircuit,
+    number: "01",
+    description:
+      "Model Colombo's road network and urban activity demand to study strategic EV charging-station locations using shortest-path distances and facility-location optimization.",
+    tags: ["Python", "OSMnx", "NetworkX", "MCLP", "P-Median", "GraphSAGE"],
+    repo: "https://github.com/Avindu-kanishka/ev-charging-optimization",
+    accent: "violet",
+  },
+  {
     title: "Food Price Intelligence",
     category: "Machine Learning",
     icon: TrendingUp,
-    number: "01",
+    number: "02",
     description:
       "Explore Sri Lankan vegetable prices with forecasting, price-trend classification, and anomaly detection using HARTI market data.",
     tags: ["Python", "Scikit-learn", "XGBoost", "Streamlit"],
@@ -85,23 +96,12 @@ const projects = [
     title: "Sri Lanka Tourism Analytics",
     category: "Data Analytics",
     icon: ChartNoAxesCombined,
-    number: "02",
+    number: "03",
     description:
       "Analyze tourist-arrival trends from SLTDA data, compare source markets, and explore time-series forecasting and market segments.",
     tags: ["Python", "Pandas", "Forecasting", "Analytics"],
     repo: "https://github.com/Avindu-kanishka/SLTDA-Tourism-Capstone",
     accent: "blue",
-  },
-  {
-    title: "Sri Lanka Weather ETL",
-    category: "Data Engineering",
-    icon: Database,
-    number: "03",
-    description:
-      "Collect and transform weather data for Sri Lankan districts, store observations in PostgreSQL, and explore trends in a dashboard.",
-    tags: ["Python", "PostgreSQL", "ETL", "Streamlit"],
-    repo: "https://github.com/Avindu-kanishka/weather-etl-pipeline",
-    accent: "gold",
   },
   {
     title: "Sri Lankan Review Sentiment",
@@ -114,20 +114,9 @@ const projects = [
     repo: "https://github.com/Avindu-kanishka/sri-lankan-sentiment-analysis",
     accent: "violet",
   },
-  {
-    title: "Student Performance ML",
-    category: "Machine Learning",
-    icon: ChartNoAxesCombined,
-    number: "05",
-    description:
-      "Investigate whether mental-health and lifestyle indicators predict CGPA, using model comparisons and transparent baseline evaluation.",
-    tags: ["Python", "Regression", "Scikit-learn", "SHAP"],
-    repo: "https://github.com/Avindu-kanishka/student-performance-ml",
-    accent: "rose",
-  },
 ];
 
-const filters = ["All", "Machine Learning", "Data Analytics", "Data Engineering", "NLP"];
+const filters = ["All", "Graph Theory", "Machine Learning", "Data Analytics", "NLP"];
 
 function SectionHeading({ eyebrow, title, description, align = "left" }) {
   return (
