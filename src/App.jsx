@@ -98,8 +98,8 @@ const projects = [
     icon: ChartNoAxesCombined,
     number: "03",
     description:
-      "Analyze tourist-arrival trends from SLTDA data, compare source markets, and explore time-series forecasting and market segments.",
-    tags: ["Python", "Pandas", "Forecasting", "Analytics"],
+      "Build an interactive Power BI dashboard to analyze SLTDA tourist-arrival trends, compare source markets, and explore time-series forecasting and market segments.",
+    tags: ["Power BI", "DAX", "Power Query", "Data Modeling", "Python", "Pandas", "Forecasting"],
     repo: "https://github.com/Avindu-kanishka/SLTDA-Tourism-Capstone",
     accent: "blue",
   },
